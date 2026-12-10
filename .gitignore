@@ -1,0 +1,22 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+.ipynb_checkpoints/
+
+# Local Streamlit and secrets
+.streamlit/secrets.toml
+.env
+.env.*
+
+# Temporary report extraction and evaluation files
+.report_*
+.tmp_*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/settings.json

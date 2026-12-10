@@ -1,0 +1,33 @@
+{
+  "dataset": "loksetu_combined_training_dataset.csv",
+  "dataset_rows": 1540,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "tasks": {
+    "priority": {
+      "status": "evaluated",
+      "labelled_rows": 1540,
+      "recommended_by_macro_f1": "Logistic Regression",
+      "selection_metric": "cv_f1_macro_mean"
+    },
+    "department": {
+      "status": "evaluated",
+      "labelled_rows": 1093,
+      "recommended_by_macro_f1": "Logistic Regression",
+      "selection_metric": "cv_f1_macro_mean"
+    },
+    "duplicate_detection": {
+      "status": "skipped",
+      "labelled_rows": 0,
+      "reason": "No confirmed duplicate_group_id labels exist; add reviewed duplicate groups before calculating precision/recall."
+    }
+  },
+  "results_file": "model_comparison.csv",
+  "notes": [
+    "Cross-validation means and standard deviations are the primary comparison.",
+    "Holdout metrics are included as a second check on an unseen 20% split.",
+    "SVM confidence metrics use softmax-normalized decision scores and are not calibrated probabilities.",
+    "The dataset is a prototype mix and does not establish Pune production performance."
+  ]
+}
